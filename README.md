@@ -1,6 +1,5 @@
 <!-- ============================================================
   GitHub Profile README — Israr Hussain
-  Replace remaining social/email placeholders before uploading
   ============================================================ -->
 
 <div align="center">
@@ -103,32 +102,6 @@
   <img src="https://ghchart.rshah.org/38bdf8/israr381" alt="Israr Hussain GitHub Contribution Chart" width="100%" />
   <br /><br />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=israr381&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=7dd3fc&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
-</div>
-
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Linked%20Paperclips.png" alt="Connect" width="28" height="28" /> Connect With Me
-
-<div align="center">
-
-  <p>Let's build something great together — feel free to reach out!</p>
-
-  <a href="https://github.com/israr381">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://twitter.com/YOUR_TWITTER_USERNAME">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="https://YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
-  </a>
-
 </div>
 
 ---
